@@ -30,3 +30,9 @@ npm start
 ```
 
 The app is available at [http://localhost:3000](http://localhost:3000) (same port as development unless you set `PORT`).
+<img width="1896" height="905" alt="image" src="https://github.com/user-attachments/assets/7a3c7cd8-d87d-4a25-9d87-45f7566c87cb" />
+<img width="1893" height="907" alt="image" src="https://github.com/user-attachments/assets/0a953eb3-4f39-402b-b72f-a3e4d0e68f14" />
+<img width="1877" height="908" alt="Screenshot 2026-06-12 142144" src="https://github.com/user-attachments/assets/0b3c5124-61fb-4315-9e23-72035b9e1df3" />
+
+
+
